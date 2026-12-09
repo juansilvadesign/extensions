@@ -14,7 +14,7 @@
 
 ### Summary
 
-[🔥 Must Have](#must-have) • [🎨 Design](#design) • [💻 Coding](#coding) • [👥 HR](#hr) • [📣 Marketing](#marketing) • [🕵️‍♂️ Hacking](#hacking) • [✨ Others](#others)
+[🔥 Must Have](#must-have) • [🎨 Design](#design) • [💻 Coding](#coding) • [👥 HR](#hr) • [📣 Marketing](#marketing) • [🕵️‍♂️ Hacking](#hacking) • [✨ Others](#others) • [🛠️ Built by me](#️-built-by-me)
 
 ## 🔥 Must Have
 
@@ -419,3 +419,14 @@
 | Extension | Description | Support |
 |-----------|-------------|---------|
 | **[Plus]()** | Live screenshots of any app or website | <a href="https://chromewebstore.google.com/detail/plus-live-screenshots-of/bnebanooamokkihfjepphafoekheipfh"><img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/chrome/chrome_48x48.png" width="24" /></a> <a href=""><img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/firefox/firefox_48x48.png" width="24" /></a> <a href=""><img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/edge/edge_48x48.png" width="24" /></a> |
+
+## 🛠️ Built by me
+
+Open source, load unpacked from the repo (no store listing yet). Firefox builds: `npm run build:firefox` → `dist/firefox/` (see each README). Signed unlisted builds: `bash sign-firefox.sh` (AMO keys in a gitignored `.env`).
+
+| Extension | Description | Support |
+|-----------|-------------|---------|
+| **[Instagram Moodboard Capture](https://github.com/juansilvadesign/instagram-figma-moodboard)** | Click-to-download Instagram posts, stories and highlights, plus whole-profile capture for a Figma moodboard | <a href="https://github.com/juansilvadesign/instagram-figma-moodboard"><img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/chrome/chrome_48x48.png" width="24" /></a> <a href="https://github.com/juansilvadesign/instagram-figma-moodboard#firefox"><img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/firefox/firefox_48x48.png" width="24" /></a> |
+| **[One-Click Video Downloader](https://github.com/juansilvadesign/one-click-video-downloader)** | Detect and save authorized page videos, merging separate streams through a local FFmpeg host | <a href="https://github.com/juansilvadesign/one-click-video-downloader"><img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/chrome/chrome_48x48.png" width="24" /></a> <a href="https://github.com/juansilvadesign/one-click-video-downloader#firefox"><img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/firefox/firefox_48x48.png" width="24" /></a> |
+| **[Twitter Video Downloader](https://github.com/juansilvadesign/twitter-video-downloader)** | Download one X/Twitter video as an MP4 under a chosen size cap (e.g. 10 MiB for Discord) | <a href="https://github.com/juansilvadesign/twitter-video-downloader"><img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/chrome/chrome_48x48.png" width="24" /></a> <a href="https://github.com/juansilvadesign/twitter-video-downloader#firefox"><img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/firefox/firefox_48x48.png" width="24" /></a> |
+| **[Endoplexity](https://github.com/juansilvadesign/Endoplexity)** | Agentic browser control from a side panel, driven by your existing `claude` or `cursor-agent` CLI (Chromium-only: it relies on the debugger API) | <a href="https://github.com/juansilvadesign/Endoplexity"><img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/chrome/chrome_48x48.png" width="24" /></a> |
